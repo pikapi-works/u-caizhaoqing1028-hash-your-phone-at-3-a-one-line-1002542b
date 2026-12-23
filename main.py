@@ -27,6 +27,13 @@ was sweet where the brief asks for fresh and funny first.
 The gate is 140 characters and the sentence uses 134, nearly the
 whole allowance, with no clause that could be cut without losing
 either the lie, the motive, or the dying direction at the end.
+Revision audit: the six spare characters were deliberately left
+unspent. Adding a street name after turn left would spend them on
+scenery and blunt the hedge, while moving probably earlier would
+warn the owner before the direction and kill the betrayal. The
+final clause must land last because the confession, motive, and
+death are only setup; the laugh is being abandoned mid-instruction
+by a navigator whose last act is to doubt its own final word.
 Determinism is kept by hard-coding the sentence as one literal,
 writing it once with a single trailing newline, and using no
 random choice, clock, network, or environment input in the file.
